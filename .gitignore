@@ -1,0 +1,26 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables and credentials
+.env
+.env.*
+
+# Jupyter temporary files
+*.ipynb_checkpoints
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+
+# Local database
+/data/inventory.db
