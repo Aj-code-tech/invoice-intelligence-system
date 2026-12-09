@@ -162,14 +162,6 @@ python -m streamlit run app.py
 python validate_invoice_rules.py
 ```
 
-## Future Improvements
-
-- Integration of verified historical invoice audit labels.
-- Advanced invoice anomaly detection.
-- Vendor-level risk analysis.
-- Automated invoice monitoring and reporting.
-- Deployment to a cloud platform.
-
 ## Disclaimer
 
 This application identifies potential invoice risks using predefined business rules. A flagged invoice requires manual review and should not automatically be considered fraudulent.
